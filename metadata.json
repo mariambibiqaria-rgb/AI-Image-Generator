@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Generator",
+  "description": "An application that generates ultra-realistic images from a text prompt using the Gemini API. The initial prompt showcases a cinematic car race scene.",
+  "requestFramePermissions": []
+}
